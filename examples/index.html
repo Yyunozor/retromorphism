@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rétromorphisme · Un lecteur, trois finitions</title>
+<link rel="stylesheet" href="reader.css">
+<style>
+body{margin:0;background:#18171b;color:#f5f1eb}
+main{width:min(730px,94%);margin:32px auto}
+h1{font:600 clamp(24px,5vw,46px)/1.16 system-ui;letter-spacing:-.05em;margin:0 0 28px}
+</style>
+<main><h1>Une cartouche, trois finitions</h1>
+<!-- reader -->
+<div data-reader>
+  <div class="rm" data-skin="studio" data-view="1">
+    <div class="rm-case">
+      <div class="rm-head">
+        <svg class="rm-logo" viewBox="0 0 148 36" role="img" aria-label="NDX"><path d="M12.6 .03L.03 .03L0 35.57L11.49 35.54L11.6 11.27L36.51 35.63L49.95 35.45Z"/><path d="M38.56 .06L38.55 20.65L49.95 31.45L50.05 .03Z"/><path d="M99.59,9.12c-2.31-3.61-5.92-5.6-9.85-7.03C85.42.73,81.09.04,76.52.04l-21.12-.04v5.7s20.27.09,20.27.09c6.74.04,13.53,2.9,14.19,10.47.32,3.68-.41,7.37-3.18,10.12-5.35,4.49-13.03,3.34-19.64,3.46l-.09-21.2-11.53.02.04,26.97,23.06-.02c4.36-.31,8.38-.84,12.42-2.29,3.62-1.5,6.83-3.58,8.93-7.19,3.07-5.31,2.96-11.96-.27-16.99Z"/><path d="M120.92 16.35L114.15 16.35L97 0L110.4 0L120.92 10.03ZM120.92 19.25L120.92 22.8L117.2 19.25ZM123.83 16.35L123.83 12.8L127.55 16.35ZM123.83 25.57L123.83 19.25L130.6 19.25L147.75 35.6L134.35 35.6ZM117.2 16.35L120.92 12.8L120.92 16.35ZM114.15 19.25L120.92 19.25L120.92 25.57L110.4 35.6L97 35.6ZM123.83 16.35L123.83 10.03L134.35 0L147.75 0L130.6 16.35ZM123.83 19.25L127.55 19.25L123.83 22.8Z"/></svg>
+        <b>Cartouche</b><div class="rm-vent"></div><span>Nº 05</span>
+      </div>
+      <div class="rm-door">
+        <div class="rm-panel" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="rm-mark"></div>
+        <div class="rm-window">
+          <img src="../assets/retro-cartouche.webp" alt="Cartouche 05 de devNDX. Les stries suivent le bord de la coque.">
+          <img src="../assets/retro-eclate.webp" alt="Étiquette, coque, circuit et fond de la cartouche séparés." hidden>
+          <img src="../assets/retro-guides.svg" alt="Les traits prolongent les deux directions du boîtier.">
+        </div>
+        <span class="rm-note">NDX / 2026</span>
+      </div>
+      <div class="rm-foot">
+        <div class="rm-keys" role="group" aria-label="Vue de la cartouche">
+          <button type="button" class="rm-key" aria-pressed="false" data-detail="La cartouche est fermée.">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3zM7 4v9h10V4m-9 16v-3h8v3"/></svg>Objet
+          </button>
+          <button type="button" class="rm-key" aria-pressed="true" data-detail="Les guides prolongent les arêtes de la coque.">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h20M2 18h20M6 2v20M18 2v20M6 18 18 6"/></svg>Tracé
+          </button>
+          <button type="button" class="rm-key" aria-pressed="false" data-detail="Les quatre couches de la cartouche sont séparées.">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>Éclaté
+          </button>
+        </div>
+        <span class="rm-index" aria-hidden="true"><b>02</b><small> / 03</small></span>
+      </div>
+      <span role="status" class="rm-status"></span>
+    </div>
+  </div>
+  <div class="rm-themes" role="group" aria-label="Finition du lecteur">
+    <button type="button" data-set="studio" aria-pressed="true" data-info="Graphite · La tranche de la touche descend de 2 px. Un filet de laiton suit la fenêtre.">Graphite</button>
+    <button type="button" data-set="paper" aria-pressed="false" data-info="Ivoire · Le fond uni dégage le contour de l’objet. La touche active prend une teinte de terre cuite.">Ivoire</button>
+    <button type="button" data-set="plot" aria-pressed="false" data-info="Plan · La trame passe de 32 à 16 px. Des angles plus serrés laissent lire les lignes de construction.">Plan</button>
+  </div>
+  <div data-material aria-live="polite">Graphite · La tranche de la touche descend de 2 px. Un filet de laiton suit la fenêtre.</div>
+</div>
+<!-- end -->
+<noscript>Les vues et les finitions nécessitent JavaScript. La vue Tracé reste visible.</noscript>
+</main>
+<script src="reader.js"></script>
+</html>
