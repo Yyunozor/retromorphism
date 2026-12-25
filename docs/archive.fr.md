@@ -77,7 +77,7 @@ Début mars, le travail se partage entre le bandeau mobile et le défilement sur
 
 ### 9 au 11 juillet · Une carte à gauche, une lecture à droite
 
-Dans Émergence, Memoria permet de parcourir un ensemble de notes. On survole un point de la carte pour en lire un aperçu. Pour garder une note sous les yeux, on l’épingle. Le 11 juillet, un clic sur le titre d’un groupe rapproche la carte et fixe aussi la lecture à droite. Jusque-là, le passage de la souris sur un autre point pouvait la remplacer.
+Memoria permet de parcourir un ensemble de notes. On survole un point de la carte pour en lire un aperçu. Pour garder une note sous les yeux, on l’épingle. Le 11 juillet, un clic sur le titre d’un groupe rapproche la carte et fixe aussi la lecture à droite. Jusque-là, le passage de la souris sur un autre point pouvait la remplacer.
 
 ### 16 juillet · Trois essais pour la même note
 
@@ -101,7 +101,7 @@ La première intégration dans le hub commence le 16. Le 17, la découpe du band
 
 ![Capture historique anonymisée de Memoria. Un nuage de points occupe la fenêtre de gauche. Le lecteur est libre à droite.](../assets/memoria-constellation.png)
 
-*Émergence, capture anonymisée conservée dans le recueil. La carte occupe presque toute la largeur. Le panneau de lecture attend à droite.*
+*Memoria, capture anonymisée conservée dans le recueil. La carte occupe presque toute la largeur. Le panneau de lecture attend à droite.*
 
 ## Mobile
 
@@ -174,7 +174,7 @@ En janvier, la cartouche donnait sa forme au champ de recherche. Dans le rayon d
 
 - **NDEX, premier dépôt.** Cahier des charges v0.1, spécification d’interface du 10 janvier (*Wireframe 1, Collection View*), planches de marque des 10 et 11, complément sur les voyants du 18 et composant du 20. La première occurrence retrouvée du mot date du 10. La date du choix du nom reste inconnue.
 - **NDEX V2.** README du 29 janvier, maquette du 7 février, travaux sur le défilement du 2 mars et le bandeau du 16 juillet. Les vues du 10 octobre proviennent de la comparaison locale de l’application et du dossier de migration.
-- **Émergence.** Carnets du hub du 9 au 18 juillet. Les deux maquettes du 16 ont été rouvertes depuis leur code d’origine conservé le 17. La capture anonymisée provient du [recueil](../assets/memoria-constellation.png).
+- **Memoria.** Carnets du hub du 9 au 18 juillet. Les deux maquettes du 16 ont été rouvertes depuis leur code d’origine conservé le 17. La capture anonymisée provient du [recueil](../assets/memoria-constellation.png).
 - **Recueil et studio.** [Premières captures](history.md), [relevés](measured.md), études de marque de novembre et études du studio des 13 et 20 décembre. Les images du lecteur n° 05 illustrent une déclinaison du mémoire.
 
 [Revenir à NDEX V1](#ndex-v1) · [Mémoire](../README.fr.md) · [Design system](system.fr.md) · [English](archive.md)

@@ -77,7 +77,7 @@ In early March work split between the mobile header and scrolling on desktop. On
 
 ### 9 to 11 July · A map on the left, a reader on the right
 
-Memoria is where you browse notes in Émergence. Hover over a point to preview a note. Pin it to keep reading. On 11 July a click on a group title began to do two things together. It zoomed in on the map and pinned the selection on the right. Previously, brushing another point with the pointer could replace the preview.
+Memoria is where you browse notes. Hover over a point to preview a note. Pin it to keep reading. On 11 July a click on a group title began to do two things together. It zoomed in on the map and pinned the selection on the right. Previously, brushing another point with the pointer could replace the preview.
 
 ### 16 July · Three versions of one note
 
@@ -101,7 +101,7 @@ Work on bringing these panels into the hub began on the 16th. On the 17th the cu
 
 ![Anonymised Memoria capture. A cloud of dots fills the left window. The reader on the right is free.](../assets/memoria-constellation.png)
 
-*Émergence, anonymised capture from the collection. The map fills most of the screen. The reading pane waits on the right.*
+*Memoria, anonymised capture from the collection. The map fills most of the screen. The reading pane waits on the right.*
 
 ## Mobile
 
@@ -174,7 +174,7 @@ In January the cartridge slot gave the search field its shape. On the December s
 
 - **First NDEX repository.** Product brief v0.1, interface specification of 10 January (*Wireframe 1, Collection View*), logo sheets of 10 and 11 January, indicator notes of 18 January and component of 20 January. The earliest use of the term we have found dates to the 10th. The date the name was chosen is unknown.
 - **NDEX V2.** README of 29 January, mockup of 7 February, work on scrolling on 2 March and on the header on 16 July. The October views come from local app comparisons and migration records dated 10 October.
-- **Émergence.** Hub logs from 9 to 18 July. The two studies of 16 July were rendered from their original code preserved on 17 July. The anonymised capture comes from the [collection](../assets/memoria-constellation.png).
+- **Memoria.** Hub logs from 9 to 18 July. The two studies of 16 July were rendered from their original code preserved on 17 July. The anonymised capture comes from the [collection](../assets/memoria-constellation.png).
 - **Collection and studio.** [Early captures](history.md), [measurements](measured.md), November lettering and studio studies of 13 and 20 December. The pictures of reader 05 illustrate a design developed for the essay.
 
 [Back to NDEX V1](#ndex-v1) · [Essay](../README.md) · [Design system](system.md) · [Français](archive.fr.md)

@@ -91,7 +91,7 @@ Les références consignées en août éclairent ces choix. Le bouton d’éject
 
 En novembre, la marque du studio fournit un contre-exemple utile. La matrice de points fonctionne en grand. À 96 px, elle mange le dessin des lettres. La petite version garde DEV en or et abandonne la vitre.
 
-[NDEX V1](docs/archive.fr.md#ndex-v1) · [NDEX V2](docs/archive.fr.md#ndex-v2) · [Memoria dans Émergence](docs/archive.fr.md#memoria) · [Les interfaces d’octobre](docs/archive.fr.md#octobre) · [Historique du recueil](docs/history.md)
+[NDEX V1](docs/archive.fr.md#ndex-v1) · [NDEX V2](docs/archive.fr.md#ndex-v2) · [Memoria](docs/archive.fr.md#memoria) · [Les interfaces d’octobre](docs/archive.fr.md#octobre) · [Historique du recueil](docs/history.md)
 
 ## Utiliser le recueil
 

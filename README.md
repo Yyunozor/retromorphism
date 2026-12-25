@@ -91,7 +91,7 @@ The references recorded in August shed light on those choices. The eject key on 
 
 In November the studio mark provided a useful counterexample. The dot matrix carries the letters at large sizes. At 96 pixels it obscures them. The small version keeps DEV in gold and drops the glass.
 
-[NDEX V1](docs/archive.md#ndex-v1) · [NDEX V2](docs/archive.md#ndex-v2) · [Memoria in Émergence](docs/archive.md#memoria) · [October layouts](docs/archive.md#october) · [Earlier versions of the guide](docs/history.md)
+[NDEX V1](docs/archive.md#ndex-v1) · [NDEX V2](docs/archive.md#ndex-v2) · [Memoria](docs/archive.md#memoria) · [October layouts](docs/archive.md#october) · [Earlier versions of the guide](docs/history.md)
 
 ## Using this repository
 
